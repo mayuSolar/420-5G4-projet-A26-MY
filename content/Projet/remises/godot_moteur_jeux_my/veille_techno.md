@@ -175,6 +175,7 @@ __Questions__ :
 ###### Plan
 - Introduction sur moteur de jeux
 - Tableau de comparaison avec d'autres moteurs de jeux (Unreal, Unity, etc?)
+- Quoi Godot
 - Qui a développé
 - Languages de programmation utilisées
 - Pré-connaissances avant d'utiliser?
