@@ -172,6 +172,18 @@ __Questions__ :
 - Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
 - Quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie.
 
+###### Plan
+- Introduction sur moteur de jeux
+- Tableau de comparaison avec d'autres moteurs de jeux (Unreal, Unity, etc?)
+- Qui a développé
+- Languages de programmation utilisées
+- Pré-connaissances avant d'utiliser?
+- Types de jeux développés
+- Où trouver ces jeux
+- Principales sections du moteur de jeux
+- Références ou commandes utiles à savoir
+
+<br />
 
 ###### Sources primaires retenues
 
