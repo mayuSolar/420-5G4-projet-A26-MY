@@ -1,33 +1,37 @@
 +++
-title = "Veille technologique"
+title = "Veille technologique - Moteur de jeux Godot"
 weight = 1
 +++
 
-Les actions entreprises pour votre veille technologique.
-
+<!-- PROMPTS -->
 ## 1. Premiers prompts
-Pour rechercher sur le sujet du moteur de jeux Godot d'une manière approfondie et bien citées, j'ai décidé de choisir Perplexity qui est un moteur de recherche et un agent conversationnel connu pour générer des réponses précises et fiables. Il inclut également ses sources, ce qui faciliterait la comparaison aux résultats générés par un moteur de recherche traditionnel Google.
+__Modèle__ : Perplexity
+<br />
+__Version__ : Gratuite
+<br />
+<br />
+Pour rechercher sur le sujet du moteur de jeux Godot d'une manière approfondie et bien citées, j'ai décidé de choisir Perplexity qui est un moteur de recherche et un agent conversationnel connu pour générer des réponses précises et fiables. Il inclut également ses sources, ce qui faciliterait la comparaison aux résultats générés par un moteur de recherche traditionnel comme Google.
 
-Modèle : Perplexity
-Version : Gratuite
-Discussion
+Voici les prompts envoyés au modèle Perplexity :
 
-Voici le premier prompt envoyé au modèle Perplexity :
-
->[!Info]
-> PROMPT 1 : 
+>[!info]- Prompt 1
 > J'aimerais apprendre sur le moteur de jeux Godot. Pouvez-vous me chercher des sites Webs, des vidéos tutoriels, ou autres documentations utiles, extensives  et facile à comprendre pour bien expliquer le sujet intéressé.
 
+>[!info]- Prompt 2
+> Peux-tu me résumer en étapes les informations essentielles sur le sujet?
 
-Après avoir seulement eu des résultats en français, car j'ai écrit le prompt en français. Je lui demande pour des sources anglophones. 
-Voici le deuxième prompt envoyé au modèle Perplexity : 
+>[!info]- Prompt 3
+> Est-ce qu'il y a des ressources pertinentes et complémentaires à ce que tu m'as généré comme ressources sur le moteur de jeux Godot?
 
+<br />
+<br />
 
+<!-- RÉPONSES LLM PERPLEXITY -->
 ## 2. Réponses du LLM Perplexity
 Voici la réponse généré de Perplexity :
 
->[!Info]
-> PROMPT 1 : 
+<!-- RÉPONSES PROMPT 1 -->
+>[!Info]- Prompt 1
 > ### Ressources pour apprendre Godot
 > Le meilleur point de départ est la documentation officielle en français, puis les parcours gratuits de GDQuest, qui sont en anglais. Je n'ai pas trouvé de liste de chaînes YouTube francophones dans ces résultats, donc je n'en cite aucune.
 >
@@ -55,47 +59,67 @@ Voici la réponse généré de Perplexity :
 >Si vous voulez des chaînes YouTube francophones précises, dites-le-moi et je ferai une recherche ciblée.
 
 
-
-
->[!Info]
-> PROMPT 2 : 
-> ## Ressources en anglais pour apprendre Godot
+<!-- RÉPONSE PROMPT 2 -->
+>[!info]- Prompt 2
+> Peux-tu me résumer en étapes les informations essentielles sur le sujet?
+>## Godot en étapes
+>Godot est un moteur de jeu 2D et 3D gratuit, open source et communautaire. Voici les points essentiels, dans l'ordre où vous en aurez besoin.
 >
-> Voici les ressources anglophones les plus utiles : la documentation officielle, quelques chaînes YouTube très suivies et des cours complets gratuits.
-> 
-> ### Documentation officielle
-> - [Introduction à la documentation](https://docs.godotengine.org/en/latest/about/introduction.html) : la section « Getting Started » est le point d'entrée recommandé pour les nouveaux utilisateurs. [docs.godotengine](https://docs.godotengine.org/en/latest/about/introduction.html)
-> - [Tutorials and resources](https://docs.godotengine.org/en/stable/community/tutorials.html) : une liste de tutoriels et de ressources créés par la communauté. La documentation conseille YouTube pour la vidéo. [docs.godotengine](https://docs.godotengine.org/en/stable/community/tutorials.html)
-> - [Learning new features](https://docs.godotengine.org/en/stable/getting_started/introduction/learning_new_features.html) : cette page renvoie vers la liste de la communauté si vous cherchez un tutoriel sur un genre précis, comme un RPG ou un platformer. [docs.godotengine](https://docs.godotengine.org/en/stable/getting_started/introduction/learning_new_features.html)
-> - Les séries officielles « 2D » et « 3D » sont les seules de la documentation. Elles ne couvrent pas de genres de jeu précis. [docs.godotengine](https://docs.godotengine.org/en/stable/getting_started/introduction/learning_new_features.html)
+>1. **Comprendre ce qu'est Godot.** C'est un moteur multiplateforme qui crée des jeux 2D et 3D depuis une interface unifiée. Il fournit les outils courants pour que vous n'ayez pas à les recréer. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
 >
-> ### Chaînes et vidéos YouTube
-> - GDQuest : ses vidéos sont bien considérées dans la communauté et souvent recommandées aux débutants. [docs.godotengine](https://docs.godotengine.org/en/stable/community/tutorials.html)
-> - Brackeys : « How to make a Video Game – Godot Beginner Tutorial » (environ 8,8 M de vues, 1 h 17) et « How to program in Godot – GDScript Tutorial ». Un utilisateur de Reddit note que le premier a plus de deux ans, il est donc un peu daté. [developereducators](https://developereducators.com/best/godot/)
-> - Clear Code : « The ultimate introduction to Godot 4 », environ 2 M de vues. Sa série est jugée très bonne sur Reddit. [developereducators](https://developereducators.com/best/godot/)
-> - Autres noms cités par la communauté : Grumn et Fat Earth Studios. Heartbeast et Chris' Tutorials sont aussi bien classés dans un palmarès, dont la source est peu fiable. [reddit](https://www.reddit.com/r/godot/comments/1uynscs/any_good_beginner_tutorials_as_well_as_exercises/)
-> - [Liste « awesome » sur GitHub](https://github.com/mogoh/godot-4-awesome-help) : une liste de tutoriels et ressources pour Godot 4, avec une section débutant. [github](https://github.com/mogoh/godot-4-awesome-help)
+>2. **Connaître la licence.** Godot est sous licence MIT, sans royalties ni conditions. Vos jeux vous appartiennent entièrement. Le projet est indépendant et soutenu par la fondation à but non lucratif Godot Foundation. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
 >
-> ### Cours complets gratuits
-> - GDQuest : [Your first 3D game with Godot 4](https://www.gdquest.com/library/first_3d_game_godot4_arena_fps/), un cours gratuit pour coder un jeu 3D complet pas à pas. [gdquest](https://www.gdquest.com/library/first_3d_game_godot4_arena_fps/)
-> - The GameDev Tavern : plus de 70 heures de tutoriels gratuits et open source sur YouTube. « Fists of Fury » (12 h) s'adresse aux débutants et « Super Soccer » (18 h) aux niveaux débutant à intermédiaire. [forum.godotengine](https://forum.godotengine.org/t/70h-of-free-high-quality-open-source-tutorials-on-youtube/147054)
-> - [Cursa](https://cursa.app/en/free-course/godot-4-for-beginners-build-a-complete-3d-platformer-game-febi) : un cours gratuit pour créer un platformer 3D. [cursa](https://cursa.app/en/free-course/godot-4-for-beginners-build-a-complete-3d-platformer-game-febi)
+>3. **Savoir où vous pouvez publier.** L'exportation se fait en un clic vers Windows, macOS et Linux, vers Android et iOS, vers le web et vers les consoles. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
 >
-> ### Par où commencer
->Si vous n'avez jamais programmé, commencez par *Learn GDScript From Zero* de GDQuest. La documentation officielle le recommande aux débutants complets. Ensuite, suivez une série vidéo comme celle de Clear Code ou de Brackeys en parallèle du tutoriel officiel « Votre premier jeu 2D ». [docs.godotengine](https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html)
+>4. **Choisir un langage.** La documentation donne ses exemples en GDScript et en C#. Pour débuter, GDScript est le choix habituel. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
+>
+>5. **Lire la documentation dans l'ordre.** Commencez par « Pour commencer », qui sert de point d'entrée aux nouveaux utilisateurs. Le « Manuel » se lit ensuite à la carte, selon la fonctionnalité qui vous intéresse. La « Référence de classes » décrit toute l'API et est aussi accessible dans l'éditeur. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
+>
+>6. **Pratiquer avec un petit projet.** Suivez le « Pas à pas », puis « Votre premier jeu 2D ». Les projets de démonstration officiels vous donnent d'autres exemples à étudier. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
+>
+>7. **Compléter avec des cours.** Les cours gratuits de GDQuest, en anglais, offrent un parcours guidé . La documentation liste aussi des tutoriels vidéo de la communauté. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
+>
+>8. **Demander de l'aide.** Si vous bloquez, essayez le Discord de la communauté Godot ou le forum. [docs.godotengine](https://docs.godotengine.org/fr/4.x/about/introduction.html)
 
+<!-- RÉPONSE PROMPT 3 -->
+>[!info]- Prompt 3
+>Oui. Voici des ressources qui complètent la documentation officielle et GDQuest, dont une en vidéo et en français.
+>
+>## Vidéos
+>- **Mina Pêcheux, « À la découverte de Godot ! » (Godot 4, en français).** La vidéo dure environ 16 minutes. Elle va de l'installation jusqu'à une petite démo de balle qui rebondit, avec une scène 3D et de la physique. [youtube](https://www.youtube.com/watch?v=pKjhV6HPPU8&list=PLbEtFK5YvXKV622OTNEczg9wl_MzwDULR)
+>- **Autres chaînes YouTube anglophones.** Un article de Gaming Campus cite BornCG, centrée sur Godot 4, Game Dev Artisan, qui traite de 3D et de GDScript, et Godotneers, qui propose des introductions à GDScript d'environ une heure. [gamingcampus](https://gamingcampus.fr/boite-a-outils/godot-tout-savoir-sur-le-moteur-de-jeu-gratuit-et-open-source.html)
+>
+>## Exemples de code à étudier
+>- **[Projets de démonstration officiels](https://github.com/godotengine/godot-demo-projects).** Chaque dossier contenant un fichier `project.godot` est un projet à ouvrir dans Godot. [github](https://github.com/godotengine/godot-demo-projects)
+>- **[Démos jouables dans le navigateur](https://godotengine.github.io/godot-demo-projects/).** Vous y trouvez par exemple des lumières et ombres 2D, un platformer physique 2D et « Squash the Creeps » en 3D. [godotengine.github](https://godotengine.github.io/godot-demo-projects/)
+>- **[Godot-Templates](https://github.com/Godot-Templates).** Ce sont des projets de départ gratuits, comme un jeu de voxels dans le style de Minecraft ou un jeu de course en 3D. [github](https://github.com/Godot-Templates)
+>
+>## Listes de ressources
+>- **[Tutoriels et ressources](https://docs.godotengine.org/fr/4.x/community/tutorials.html).** Cette page de la documentation recense des ressources tierces de la communauté. Elle recommande GDQuest pour débuter et renvoie à YouTube pour les vidéos. [docs.godotengine](https://docs.godotengine.org/fr/4.x/community/tutorials.html)
+>- **Tutoriels par genre.** La documentation précise que ses propres tutoriels ne couvrent pas de genres précis, comme un RPG ou un platformer. Pour cela, la page ci-dessus liste des contenus communautaires. [docs.godotengine](https://docs.godotengine.org/en/stable/getting_started/introduction/learning_new_features.html)
+>- **Livre gratuit sur la programmation.** Si vous préférez les livres, la documentation recommande « Automate The Boring Stuff With Python » d'Al Sweigart. Il est gratuit et sert à apprendre à programmer. [docs.godotengine](https://docs.godotengine.org/en/stable/getting_started/introduction/learning_new_features.html)
+>- **Livre en français.** L'article de Gaming Campus mentionne un livre en français sur Godot. Je n'ai pas pu en relever le titre dans l'extrait, donc je ne peux pas le nommer. [gamingcampus](https://gamingcampus.fr/boite-a-outils/godot-tout-savoir-sur-le-moteur-de-jeu-gratuit-et-open-source.html)
+>
+<br />
+<br />
 
-## 3. Audit des citations
-Ouvrez les sources citées par l’IA. Le modèle résume-t-il fidèlement l’article original ou extrapole-t-il des faits ?
+<!-- ANALYSE ET COMPARAISON DES RÉPONSES -->
+### 3. Analyse des réponses
+__Questions__ : 
+- Ouvrez les sources citées par l’IA. Le modèle résume-t-il fidèlement l’article original ou extrapole-t-il des faits ?
+- En quoi cette synthèse diffère-t-elle d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle ?
 
+Selon moi, Perplexity résume bien les articles en une phrase. Il a généré des sources oficielles et fiables. Sa liste de recommendations est bien catégorisée en deux sources principales. Cela peut éviter de naviguer entre plusieurs sites pour trouver les informations nécessaires. Lorsque j'ai comparé avec une recherche manuelle Google, les informations générées sont moins biens organisées, mais il semble générer des sites divers (Reddit, officiels, Udemy). Ces sites offrent des formations en ligne ou en présentiel, qui sont payants et non payants. 
 
-## 4. Comparaison méthodologique
-En quoi cette synthèse diffère-t-elle d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle ?
+Si tu veux apprendre gratuitement en ligne, Perplexity assemble et recommande un très bon cheminement pour commencer gratuitement. Si tu veux apprendre accompagné d'un instructeur, la recherche manuelle est une bonne source d'information.
 
+>[!tip]- Réponse du moteur de recherche Google
+> Prompt : apprendre moteur de jeux godot
+> [IMAGE À INSÉRER]
 
->[!Info]
-> RÉPONSE DE GOOGLE AI AVEC MÊME PROMPT : 
-> 
+Pour Google AI, j'ai utilisé le même premier prompt que Perplexity.
+>[!tip]- Réponse de Google AI
+>
 > Pour bien débuter avec le moteur de jeu Godot 4, l'idéal est de commencer par la documentation officielle en français combinée à des projets pratiques guidés en vidéo ou interactifs.
 > Voici les meilleures ressources, classées par format, pour apprendre facilement et en profondeur :
 >
@@ -126,16 +150,44 @@ En quoi cette synthèse diffère-t-elle d’une recherche manuelle directe (docu
 > • Le type de jeu qui vous attire le plus (2D, 3D, plateforme, RPG, etc.)
 > • Votre préférence linguistique (uniquement en français ou anglais accepté)
 
+<br />
+<br />
+
+<!-- RESSOURCE DE RÉFÉRENCE -->
+## 5. Ressources de référence
+__Question__ : Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
+
+J'ai identifié deux ressources de référence pertinente. La première ressource est la documentation officielle qui a été généré par Perplexity et le moteur de recherche Google. La deuxième ressource est un site où se trouve beaucoup de tutoriels intéressants. Il a été généré par les deux également, mais c'était la deuxième recommandation de Perplexity, tandis que dans les résultats dans le moteur de recherche Google, le site de tutoriels a été repoussé dans la deuxième page de résultats. Il est considéré peu prioritaire.
+
+Documentation officielle Godot Doc : https://docs.godotengine.org/fr/4.x/index.html#
+GDQuest : https://www.gdquest.com/
 
 
-## 5. Source pivot 
-Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
+<br />
+<br />
+
+<!-- PLAN DES NOTES DE COURS -->
+## 6. Plan pour les notes de cours
+__Questions__ : 
+- Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
+- Quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie.
 
 
-## 6. Le corpus pour les notes de cours
-Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
+###### Sources primaires retenues
 
-Quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. 
+__Site officiel Godot__
+<br />
+Le site officiel est une bonne source de documentation pour approfondir mes connaissances sur Godot telles que comment utiliser Godot, d'apprendre sur les détails techniques du moteur et si tu veux modifier directement dans le code source pour personnaliser à tes préférences, il y a la section « Référence de classe » qui est très détaillée.
 
-L’état de la communauté est un bon indice sur technologie.
+<br />
 
+__GDQuest__
+<br />
+Les tutoriels semblent adaptés et attrayants pour une personne débutante, puisqu'il est coloré et a l'air facile à suivre.
+
+<br />
+
+###### Suivi dans les réseaux sociaux
+- Blog sur le site officiel Godot (https://godotengine.org/blog/)
+- Communautés officiels et réseaux sociaux (Bluesky, Mastodon, Youtube, Twitch) (https://godotengine.org/community/)
+- GDQuest Twitter (https://x.com/NathanGDQuest)
