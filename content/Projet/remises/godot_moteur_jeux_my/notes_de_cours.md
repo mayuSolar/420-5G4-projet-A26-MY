@@ -3,10 +3,10 @@ title = "Notes de cours - Moteur de jeux Godot"
 weight = 2
 +++
 
-## Introduction sur les moteurs de jeux
+## Introduction sur les moteurs de jeu
 
 
-## Tableau de comparaison avec d'autres moteurs de jeux (Unreal, Unity, etc?)
+## Tableau de comparaison avec d'autres moteurs de jeu (Unreal, Unity, etc?)
 
 
 ## Qu'est-ce que Godot?
@@ -21,13 +21,13 @@ weight = 2
 ## Pré-connaissances avant d'utiliser?
 
 
-## Types de jeux développés
+## Types de jeu développés
 
 
-## Où trouver ces jeux
+## Où trouver ces jeu
 
 
-## Principales sections du moteur de jeux
+## Principales sections du moteur de jeu
 
 
 ## Références ou commandes utiles à savoir

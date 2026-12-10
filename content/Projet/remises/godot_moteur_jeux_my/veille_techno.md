@@ -1,5 +1,5 @@
 +++
-title = "Veille technologique - Moteur de jeux Godot"
+title = "Veille technologique - Moteur de jeu Godot"
 weight = 1
 +++
 
@@ -10,18 +10,18 @@ __Modèle__ : Perplexity
 __Version__ : Gratuite
 <br />
 <br />
-Pour rechercher sur le sujet du moteur de jeux Godot d'une manière approfondie et bien citées, j'ai décidé de choisir Perplexity qui est un moteur de recherche et un agent conversationnel connu pour générer des réponses précises et fiables. Il inclut également ses sources, ce qui faciliterait la comparaison aux résultats générés par un moteur de recherche traditionnel comme Google.
+Pour rechercher sur le sujet du moteur de jeu Godot d'une manière approfondie et bien citées, j'ai décidé de choisir Perplexity qui est un moteur de recherche et un agent conversationnel connu pour générer des réponses précises et fiables. Il inclut également ses sources, ce qui faciliterait la comparaison aux résultats générés par un moteur de recherche traditionnel comme Google.
 
 Voici les prompts envoyés au modèle Perplexity :
 
 >[!info]- Prompt 1
-> J'aimerais apprendre sur le moteur de jeux Godot. Pouvez-vous me chercher des sites Webs, des vidéos tutoriels, ou autres documentations utiles, extensives  et facile à comprendre pour bien expliquer le sujet intéressé.
+> J'aimerais apprendre sur le moteur de jeu Godot. Pouvez-vous me chercher des sites Webs, des vidéos tutoriels, ou autres documentations utiles, extensives  et facile à comprendre pour bien expliquer le sujet intéressé.
 
 >[!info]- Prompt 2
 > Peux-tu me résumer en étapes les informations essentielles sur le sujet?
 
 >[!info]- Prompt 3
-> Est-ce qu'il y a des ressources pertinentes et complémentaires à ce que tu m'as généré comme ressources sur le moteur de jeux Godot?
+> Est-ce qu'il y a des ressources pertinentes et complémentaires à ce que tu m'as généré comme ressources sur le moteur de jeu Godot?
 
 <br />
 <br />
@@ -114,7 +114,7 @@ Selon moi, Perplexity résume bien les articles en une phrase. Il a généré de
 Si tu veux apprendre gratuitement en ligne, Perplexity assemble et recommande un très bon cheminement pour commencer gratuitement. Si tu veux apprendre accompagné d'un instructeur, la recherche manuelle est une bonne source d'information.
 
 >[!tip]- Réponse du moteur de recherche Google
-> Prompt : apprendre moteur de jeux godot
+> Prompt : apprendre moteur de jeu godot
 > [IMAGE À INSÉRER]
 
 Pour Google AI, j'ai utilisé le même premier prompt que Perplexity.
@@ -174,14 +174,14 @@ __Questions__ :
 
 ###### Plan
 - Introduction sur moteur de jeux
-- Tableau de comparaison avec d'autres moteurs de jeux (Unreal, Unity, etc?)
+- Tableau de comparaison avec d'autres moteurs de jeu (Unreal, Unity, etc?)
 - Quoi Godot
 - Qui a développé
 - Languages de programmation utilisées
 - Pré-connaissances avant d'utiliser?
 - Types de jeux développés
 - Où trouver ces jeux
-- Principales sections du moteur de jeux
+- Principales sections du moteur de jeu
 - Références ou commandes utiles à savoir
 
 <br />
