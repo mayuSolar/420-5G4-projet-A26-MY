@@ -5,7 +5,7 @@ weight = 3
 
 <!-- Votre atelier, avec un éventuelle lien vers un repos git. -->
 
-Dans cet atelier, vous allez installer Godot, le configurer et créer un petit jeu 2D simple.
+Dans cet atelier, vous allez installer Godot 4.5.1, le configurer et créer un petit jeu 2D simple.
 
 ## Prérequis
 Avant d'installer Godot, assurez-vous que votre ordinateur ou votre portable a ces critères au minimum : 
@@ -61,19 +61,78 @@ Avant d'installer Godot, assurez-vous que votre ordinateur ou votre portable a c
 </br>
 </br>
 
-## Installation
+## 1. Installation
+Nous allons faire l'installation du moteur de jeu Godot, version 4.5.1.
+
+1. Allez sur le site de Godot : https://godotengine.org/download/archive/
+
+2. Cherchez Godot 4.5.1-stable.
+
+3. Cliquez sur Download (Télécharger).
+
+4. Repérez votre système d'exploitation et cliquez sur  « Standard ».
+
+5. Extraire le fichier zip.
+
+6. Ouvrez le fichier Godot_v4.5.1-stable_win64.exe.
+
+7. Cliquez sur « +Créer un nouveau projet ».
+
+8. Écrivez le nom du projet « atelier_debut_godot ».
+
+9. Cliquez sur  « Créer ».
+
+10. L'éditeur Godot s'ouvre immédiatement.
+
+</br>
+</br>
+
+## 2. Configuration du projet
+1. Téléchargez le paquet de CHimmyChim https://drive.google.com/drive/folders/1hYfdNzHXwcJ1vfRx159eGt5tt3RrVlKs. Nous allons utiliser son paquet pour créer la scène de notre jeu.
+
+2. À gauche de l'éditeur, dans l'onglet « Scène », double-cliquez sur Scéne 2D.
+
+3. Cliquez sur l'onglet en-haut « Scène », et « Enregistrer la scène » (Ctrl + S).
+
+4. Le nom du fichier par défaut est « node_2d.tscn », cliquez sur « Enregistrer ».
+
+5. À gauche et en-bas de l'éditeur, sélectionnez « icon.svg » et glissez l'image à l'intérieur et au milieu de l'écran.
+
+6. On va démarrer le jeu. Cliquez en-haut de l'éditeur l'icône Play.
+
+7. Une petite fenêtre apparaît. Cliquez sur « Choisir l'actuelle ».
+
+8. Glissez le dossier du paquet téléchargé dans le Système de fichiers.
+
+9. En-haut de l'éditeur, sous l'onglet « Projet », cliquez « Paramètres du projet ».
+
+10. Sous l'onglet « Général », trouvez « Affichage », cliquez sur « Fenêtre ».
+
+11. En-haut à droite de l'écran, cliquez sur « Paramètres avancées ».
+
+12. Changez ces paramètres : </br>
+    Largeur de la fenêtre d'affichage : 384 </br>
+    Hauteur de la fenêtre d'affichage : 216 </br>
+    Redéfinir la largeur de la fenêtre : 1280 </br>
+    Redéfinir la hauteur de la fenêtre : 720 </br>
+    Étirement -> Mode : canvas_items </br>
+
+    Cliquez sur fermer.
+
+13. Supprimer l'image.
 
 
 </br>
 </br>
 
-## Configuration
+## 3. Créer un jeu
+1. 
 
+2. 
 
-</br>
-</br>
+3. 
 
-## Créer un jeu
+4. 
 
 
 </br>
@@ -81,5 +140,6 @@ Avant d'installer Godot, assurez-vous que votre ordinateur ou votre portable a c
 
 
 ##### Références
-Configuration requise. (s. d.). Godot Engine Documentation. https://docs.godotengine.org/fr/4.x/about/system_requirements.html#exported-godot-project
+ChimmyChim. (2026, 17 février). How to start making games with Godot 4 !  [Vidéo]. YouTube. https://www.youtube.com/watch?v=k340oCBXW-0
 
+Configuration requise. (s. d.). Godot Engine Documentation. https://docs.godotengine.org/fr/4.x/about/system_requirements.html#exported-godot-project
