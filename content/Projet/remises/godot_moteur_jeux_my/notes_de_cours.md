@@ -64,7 +64,7 @@ Les redevances, qui sont appelées « royalties » en anglais, sont des revenus 
 </br>
 
 ## Qu'est-ce que Godot?
-Dans le cadre du cours, nous allons apprendre sur Godot 4.7, un des moteurs de jeu les plus populaires.
+Dans le cadre du cours, nous allons apprendre sur Godot, un des moteurs de jeu les plus populaires.
 
 Godot est un moteur de jeu qui sert à développer des jeux vidéos 2D et 3D. Les jeux développés avec Godot peuvent être joués sur n'importe quelle plateforme (ex. Linux, macOS, Windows, Android, iOS, web HTML5).
 
@@ -93,9 +93,9 @@ Ce sont les langages de programmation les plus utilisées et les plus supportée
 ## Pré-connaissances avant d'utiliser?
 Pas besoin de connaissances avant d'utiliser Godot. 
 
-Par contre, si l'envie de développer des jeux plus complexes est dans tes plans ou que tu ne connais pas de langages de programmation, c'est recommandé de t'initier à GDScript. Il a été créé 
+Par contre, si l'envie de développer des jeux plus complexes est dans tes plans ou que tu ne connais pas de langages de programmation, c'est recommandé de t'initier à GDScript. Voici [un cours interactive](https://school.gdquest.com/courses/learn_2d_gamedev_godot_4/learn_gdscript/learn_gdscript_app#lets-get-started ) créé par GDQuest, une entreprise sociale regroupant des personnes qui crééent des tutoriels informatifs pour bien apprendre Godot aux utilisateurs.
 
-Si tu connais les langages de programmation tels que C++ ou/et C#, tu auras un gros avantage si tu veux aller plus loin que le moteur de jeu offre. Il peut être plus simple de coder soi-même les actions. Tu peux mélanger les trois langages de programmation dans le développement de ton jeu.
+Si tu connais les langages de programmation tels que C++ ou/et C#, tu auras un gros avantage si tu veux aller plus loin que le moteur de jeu offre. Il peut être plus simple de coder soi-même les actions. Tu peux utiliser les trois langages de programmation dans le développement de ton jeu.
 
 Si tu n'as pas de connaissance en code, il n'y a pas d'inquiétude, il est recommandé de commencer d'apprendre par GDScript. Sur le site de , les initiés peuvent débuter par des tutoriels offerts sur le site officiel de Godot ou sur le site de GDQuest. [INSÉRER LIENS]
 
@@ -128,7 +128,7 @@ https://godotengine.org/showcase/
 </br>
 </br>
 
-## Références
+##### Références
 BACKND. (2025, 7 mai). “What is Your Game Developed With ? ” — The History of Game Engines. Medium. Consulté le 10 décembre 2026, à l’adresse https://medium.com/%40backnd/what-is-your-game-developed-with-the-history-of-game-engines-4a2863d2f8d5
 
 Contributeurs aux projets Wikimedia. (2026, août 7). Moteur de jeu. https://fr.wikipedia.org/wiki/Moteur_de_jeu
