@@ -1,4 +1,4 @@
-+++
+b+++
 title = "Atelier"
 weight = 3
 +++
@@ -132,14 +132,30 @@ Nous allons faire l'installation du moteur de jeu Godot, version 4.5.1.
 </br>
 </br>
 
-## 3. Créer un jeu
-1. 
+## 3. Créer notre personnage
+1. Pour commencer, on va créer notre premier noeud. Cliquez droit sur Node2D. Ajoutez un noeud enfant.
+![Photo](/420-5G4/images/add_child_node.png)
 
-2. 
+2. Cherchez dans la barre de recherche « CharacterBody2D ».
+![Photo](/420-5G4/images/search_character_body.png)
 
-3. 
+3. Cliquez sur « Créer ».
 
-4. 
+4. Cliquez droit sur CharacterBody2D, et ajoutez un autre noeud enfant.
+
+5. Cherchez dans la barre de recherche « Sprite2D »
+
+6. Voici ce que vous devriez avoir :
+![Photo](/420-5G4/images/resultats_add_nodes.png)
+
+7. Dans le système de fichiers, dans le dossier téléchargé, cherchez « PlayerType3.png » et glissez dans l'entrecroisé des lignes dans l'interface affichée.
+![Photo](/420-5G4/images/add_playertype3.png)
+
+8. 
+
+9. 
+
+10. 
 
 
 </br>
