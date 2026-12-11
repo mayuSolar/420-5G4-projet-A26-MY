@@ -1,5 +1,5 @@
 +++
-title = "Notes de cours - Moteur de jeux Godot"
+title = "Notes de cours - Moteur de jeu Godot"
 weight = 2
 +++
 
@@ -48,21 +48,24 @@ Voici quelques moteurs de jeu les plus connus :
 ## Tableau de comparaison entre moteurs de jeu
 | Moteur        | Open source | Licence                 | Langages de programmation | Usage typique                          | Plateformes        | Coùt                     |
 | :---:         | :---:       | :---:                   | :---:                   | :---:                                   | :---:              | :---:
-| Godot         | ✔️        | MIT                       | GDScript, C#, C++       | Projets indépendants, 2D et 3D          | Windows, Linux, macOS, Android, iOS, Web | Gratuit, sans redevance |
+| Godot         | ✔️        | MIT                       | GDScript, C#, C++       | Projets indépendants, 2D et 3D          | Windows, Linux, macOS, Android, iOS, Web, VR, AR | Gratuit, sans redevance |
 | Bevy          | ✔️        | MIT ou Apache 2.0         | Rust (architecture ECS) | Projets en Rust                         | Windows, Linux, macOS, Android, iOS, Web avec limites | Gratuit, sans redevance |
 | Stride        | ✔️        | MIT                       | C#                      | 3D et 2D avec éditeur                   | Windows, Linux, macOS, Android, iOS | Gratuit, sans redevance |
 | O3DE          | ✔️        | Apache 2.0                | C++, Python, Lua        | 3D, utilisé pour New World              | Windows, Linux, macOS expérimental, Android, iOS expérimental | Gratuit, sans redevance |
-| Unity         | ❌        | Propriétaire              | C#                      | Mobile, XR, multiplateforme, 2D et 3D   | Windows, Linux, macOS, Android, iOS, Web | Gratuit sous 200 000$ de revenus, puis Pro à 2 310$ par an et par siège |
-| Unreal Engine | ❌        | Propriétaire              | C++, Blueprints         | 3D haut de gamme, titres AAA            | Windows, Linux, macOS, Android, iOS, Web non officiel | Gratuit, puis 5% au-delà de 1 M$ par jeu |
+| Unity         | ❌        | Propriétaire              | C#                      | Mobile, XR, multiplateforme, 2D et 3D   | Windows, Linux, macOS, Android, iOS, Web, VR, AR | Gratuit sous 200 000$ de revenus, puis Pro à 2 310$ par an et par siège |
+| Unreal Engine | ❌        | Propriétaire              | C++, Blueprints         | 3D haut de gamme, titres AAA            | Windows, Linux, macOS, Android, iOS, Web non officiel, VR, AR mobile | Gratuit, puis 5% au-delà de 1 M$ par jeu |
 
 Source : Généré par Perplexity AI
 
+Les redevances, qui sont appelées « royalties » en anglais, sont des revenus générés par les droits d'utilisation des logiciels à la compagnie qui les a créés. Habituellement, elles sont calculées selon l'utilisation ou les revenus générés par les jeux.
 
 
 </br>
 </br>
 
 ## Qu'est-ce que Godot?
+Dans le cadre du cours, nous allons apprendre sur Godot 4.7, un des moteurs de jeu les plus populaires.
+
 Godot est un moteur de jeu qui sert à développer des jeux vidéos 2D et 3D. Les jeux développés avec Godot peuvent être joués sur n'importe quelle plateforme (ex. Linux, macOS, Windows, Android, iOS, web HTML5).
 
 Godot est open source sous la [licence MIT](https://docs.godotengine.org/fr/4.x/about/complying_with_licenses.html#doc-complying-with-licenses) sans conditions et sans redevances. Les utilisateurs de Godot sont donc propriétaires de leurs propres jeux. S'ils décident de vendre leurs jeux, Godot ne reçoit aucun revenus.
@@ -73,7 +76,7 @@ Les utilisateurs peuvent aussi modifier à leur guise le moteur de jeu Godot pou
 </br>
 
 ## Qui a développé Godot
-
+Godot a été développé par Juan Linietsky et Ariel Manzur, des développeurs logiciels situés à Buenos Aires en Argentine. 
 
 </br>
 </br>
@@ -81,26 +84,28 @@ Les utilisateurs peuvent aussi modifier à leur guise le moteur de jeu Godot pou
 ## Langages de programmation utilisées
 C++, C#, GDScript
 
+Ce sont les langages de programmation les plus utilisées et les plus supportées par la communauté de Godot. D'autres langages de programmation peuvent aussi être utilisées pour programmer, mais il n'y a pas beaucoup de support dans la communauté.
+
 
 </br>
 </br>
 
 ## Pré-connaissances avant d'utiliser?
-Pas besoin de connaissances avant d'utiliser Godot. Par contre, si l'envie de développer des jeux plus complexes est dans tes plans, c'est mieux de t'initier à GDScript. Si tu connais les langages de programmation tels que C++ ou/et C#, tu auras un gros avantage si tu veux aller plus loin que le moteur de jeu offre. Il peut être plus simple de coder soi-même les actions. Tu peux mélanger les trois langages de programmation dans le développement de ton jeu.
+Pas besoin de connaissances avant d'utiliser Godot. 
 
-Si tu n'as pas de connaissance en code, il n'y a pas d'inquiétude, il est recommandé de commencer d'apprendre par GDScript. Sur le site de Godot, 
+Par contre, si l'envie de développer des jeux plus complexes est dans tes plans ou que tu ne connais pas de langages de programmation, c'est recommandé de t'initier à GDScript. Il a été créé 
 
-</br>
-</br>
+Si tu connais les langages de programmation tels que C++ ou/et C#, tu auras un gros avantage si tu veux aller plus loin que le moteur de jeu offre. Il peut être plus simple de coder soi-même les actions. Tu peux mélanger les trois langages de programmation dans le développement de ton jeu.
 
-## Types de jeu développés
-
+Si tu n'as pas de connaissance en code, il n'y a pas d'inquiétude, il est recommandé de commencer d'apprendre par GDScript. Sur le site de , les initiés peuvent débuter par des tutoriels offerts sur le site officiel de Godot ou sur le site de GDQuest. [INSÉRER LIENS]
 
 </br>
 </br>
 
-## Où trouver ces jeux
-
+## Jeux développés
+[INSÉRER CAPTURE ÉCRANS DES JEUX SUR GODOT]
+</br>
+https://godotengine.org/showcase/
 
 </br>
 </br>
@@ -135,5 +140,7 @@ ispmanager.com. (2024, 17 décembre). The history of game engines — from assem
 Office québécois de la langue française. (2009). moteur de jeu. Vitreine Linguistique. Consulté le 9 décembre 2026, à l’adresse https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/39373/moteur-de-jeu
 
 Perplexity. (s. d.). Perplexity AI. https://www.perplexity.ai/
+
+Wikipedia contributors. (2026, 10 décembre). Godot (game engine). Wikipedia. https://en.wikipedia.org/wiki/Godot_(game_engine)
 
 __Images__ 
