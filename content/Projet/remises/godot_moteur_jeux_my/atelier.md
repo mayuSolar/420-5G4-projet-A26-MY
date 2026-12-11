@@ -75,20 +75,25 @@ Nous allons faire l'installation du moteur de jeu Godot, version 4.5.1.
 5. Extraire le fichier zip.
 
 6. Ouvrez le fichier Godot_v4.5.1-stable_win64.exe.
+![Photo](/420-5G4/images/ouvrir_fichier_telechargement.png)
 
 7. Cliquez sur « +Créer un nouveau projet ».
+![Photo](/420-5G4/images/godot_ouvert.png)
 
 8. Écrivez le nom du projet « atelier_debut_godot ».
+![Photo](/420-5G4/images/creer_nom_projet.png)
 
 9. Cliquez sur  « Créer ».
 
 10. L'éditeur Godot s'ouvre immédiatement.
+![Photo](/420-5G4/images/editeur_ouvert.png)
 
 </br>
 </br>
 
 ## 2. Configuration du projet
 1. Téléchargez le paquet de CHimmyChim https://drive.google.com/drive/folders/1hYfdNzHXwcJ1vfRx159eGt5tt3RrVlKs. Nous allons utiliser son paquet pour créer la scène de notre jeu.
+![Photo](/420-5G4/images/telecharger_paquet.png)
 
 2. À gauche de l'éditeur, dans l'onglet « Scène », double-cliquez sur Scéne 2D.
 
@@ -99,12 +104,14 @@ Nous allons faire l'installation du moteur de jeu Godot, version 4.5.1.
 5. À gauche et en-bas de l'éditeur, sélectionnez « icon.svg » et glissez l'image à l'intérieur et au milieu de l'écran.
 
 6. On va démarrer le jeu. Cliquez en-haut de l'éditeur l'icône Play.
+![Photo](/420-5G4/images/icone_play.png)
 
 7. Une petite fenêtre apparaît. Cliquez sur « Choisir l'actuelle ».
 
 8. Glissez le dossier du paquet téléchargé dans le Système de fichiers.
 
 9. En-haut de l'éditeur, sous l'onglet « Projet », cliquez « Paramètres du projet ».
+![Photo](/420-5G4/images/chemin_parametres_projet.png)
 
 10. Sous l'onglet « Général », trouvez « Affichage », cliquez sur « Fenêtre ».
 
